@@ -29,7 +29,8 @@ optical cameras and the near-infrared camera SPIRIT, and it also supports SAINT-
 
 ## Documentation
 
-These pages are also on the [documentation site](https://orchard.readthedocs.io), which you can search, except the server notes.
+All of these pages except the job queue are also on the [documentation site](https://orchard.readthedocs.io), which you
+can search.
 
 | I want to… | Read |
 |---|---|
@@ -39,7 +40,7 @@ These pages are also on the [documentation site](https://orchard.readthedocs.io)
 | find out why a night looks odd | [Quality monitoring](docs/quality.md) and [troubleshooting](docs/troubleshooting.md) |
 | run it, or add a telescope | [Running the pipeline](docs/running.md) and [telescopes and cameras](docs/instruments.md) |
 | change the code | [Development](docs/development.md) |
-| look after the servers (server notes) | [The job queue](docs/job-queue.md), starting with its [day-to-day operations](docs/job-queue.md#day-to-day-operations). The login details are kept privately |
+| look after the servers | [The job queue](docs/job-queue.md), starting with its [day-to-day operations](docs/job-queue.md#day-to-day-operations). The login details are kept privately |
 
 There are also design notes on [plate solving](docs/plate-solving.md), the
 [calibration register](docs/calibration-register.md), [shutter detection](docs/shutter-detection.md),
