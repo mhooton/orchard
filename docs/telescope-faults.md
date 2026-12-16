@@ -189,8 +189,8 @@ Each frame's WCS comes from the first of these that has one:
 ## The census
 
 Run over the archive on 2026-10-20 (headers and solutions) and 2026-10-21 (the position logs), read-only. Every
-episode is listed in `docs/telescope_faults_census.csv` (306 rows: telescope, night, kind, target, UT range, frames,
-minutes, detail). Scripts and raw output are in `mh_scratch/telescope_faults/` (`census_tracking.py`,
+episode is listed in `telescope_faults_census.csv` (306 rows: telescope, night, kind, target, UT range, frames,
+minutes, detail), which is kept privately because it names targets: ask Matthew Hooton for a copy. Scripts and raw output are in `mh_scratch/telescope_faults/` (`census_tracking.py`,
 `census_drift.py`), `mh_scratch/sitelog_tracking/` (`census_sitelog.py`, `census_fix.py`, `crosscheck_track.py`,
 `trail_sample.py`, `*.jsonl`) and, for Artemis, `mh_scratch/artemis_tracking/` (`acp_frames.py`,
 `census_artemis.py`, `clock_check.py`, `final_offsets.py`, `verify_frames.py`, `crosscheck_artemis.py`,

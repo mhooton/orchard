@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 190" role="img" aria-labelledby="t d" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">The stages of the orchard pipeline</title>
+  <desc id="d">Raw images are calibrated (stages T1 to T6), located on the sky (T7 and T8), measured and compared to make light curves (T9 and T10), and reported, checked and published (T11 and T12).</desc>
+  <rect width="960" height="190" rx="10" fill="#f7f8fa"/>
+  <g fill="#ffffff" stroke="#1f3a5f" stroke-width="1.5">
+    <rect x="16" y="22" width="211" height="146" rx="8"/>
+    <rect x="255" y="22" width="211" height="146" rx="8"/>
+    <rect x="494" y="22" width="211" height="146" rx="8"/>
+    <rect x="733" y="22" width="211" height="146" rx="8"/>
+  </g>
+  <g fill="none" stroke="#c8441b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M232 95h17m-6-6 6 6-6 6"/>
+    <path d="M471 95h17m-6-6 6 6-6 6"/>
+    <path d="M710 95h17m-6-6 6 6-6 6"/>
+  </g>
+  <g font-size="13" font-weight="600" fill="#c8441b">
+    <text x="32" y="48">T1–T6</text><text x="271" y="48">T7–T8</text><text x="510" y="48">T9–T10</text><text x="749" y="48">T11–T12</text>
+  </g>
+  <g font-size="19" font-weight="600" fill="#1f3a5f">
+    <text x="32" y="74">Calibrate</text><text x="271" y="74">Locate</text><text x="510" y="74">Measure</text><text x="749" y="74">Publish</text>
+  </g>
+  <g font-size="14" fill="#333f4d">
+    <text x="32" y="102">Remove the camera’s own</text><text x="32" y="122">signal: bias, dark, flat,</text><text x="32" y="142">bad pixels, readout smear</text>
+    <text x="271" y="102">Plate-solve every frame,</text><text x="271" y="122">stack the best ones and</text><text x="271" y="142">match the stars to Gaia</text>
+    <text x="510" y="102">Photometry of every star,</text><text x="510" y="122">then the target compared</text><text x="510" y="142">with its neighbours</text>
+    <text x="749" y="102">PDF report on the night,</text><text x="749" y="122">checks on each light curve,</text><text x="749" y="142">then the portal</text>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+# What Read the Docs installs to build this site. The pipeline's own requirements are in docker/requirements.txt.
+sphinx>=8
+myst-parser>=4
+sphinx-book-theme>=1.1
+sphinx-copybutton
+sphinx-design

@@ -41,12 +41,13 @@ A quiet digest with last night processed means there is nothing to do.
 
 ### Commands
 
-Log in through the jump server; appct is only reachable from appcs. The `orchard-server` container is always
-running, and `q` runs everything inside it (`docker exec -i -e ORCHARD_QUEUE_ROOT=/data/SPECULOOSPipeline/queue
-orchard-server python -m jobqueue ...`):
+Log in through the jump server; appct is only reachable from appcs. The login is not in this public repository: it is
+in `SERVER_ACCESS.md`, a private file that Matthew Hooton can give you. Set `ORCHARD_JUMP_HOST` as it says, and the
+commands on this page work as printed. The `orchard-server` container is always running, and `q` runs everything
+inside it (`docker exec -i -e ORCHARD_QUEUE_ROOT=/data/SPECULOOSPipeline/queue orchard-server python -m jobqueue ...`):
 
 ```bash
-ssh -t speculoos@appcs.ra.phy.cam.ac.uk ssh appct
+ssh -t $ORCHARD_JUMP_HOST ssh appct
 alias q=/appct/data/speculoos/orchard/src/jobqueue/cron/q
 ```
 
@@ -432,7 +433,7 @@ q notify digest --print        # what this morning's digest would say; changes a
 q notify incidents [--all]     # open incidents (and recently resolved ones)
 q notify ack 7 --until 2026-11-01 --note "dome repair booked"   # hold its alert; it stays in the digest
 q notify messages              # what was delivered, with the outbox file of each
-q notify recipients --add cj467@cam.ac.uk     # the recipient list (notify.to in queue/config.json); --remove
+q notify recipients --add <address>           # the recipient list (notify.to in queue/config.json); --remove
 ```
 
 ## Notifications
@@ -517,7 +518,7 @@ A pinned snapshot of the queue code goes to `mh_scratch`, not the production tre
 repository:
 
 ```bash
-git archive <commit> src/jobqueue | ssh speculoos@appcs.ra.phy.cam.ac.uk \
+git archive <commit> src/jobqueue | ssh $ORCHARD_JUMP_HOST \
     'mkdir -p /appct/data/SPECULOOSPipeline/mh_scratch/appct-job-queue && tar -x -C /appct/data/SPECULOOSPipeline/mh_scratch/appct-job-queue'
 ```
 
@@ -609,7 +610,7 @@ so its products carry a version number of their own; see [versioning.md](version
 `git archive`, which writes the version into the staged tree, then one command on appct does the rest:
 
 ```bash
-git archive <sha> src | ssh speculoos@appcs.ra.phy.cam.ac.uk \
+git archive <sha> src | ssh $ORCHARD_JUMP_HOST \
     'mkdir -p /appct/data/speculoos/deploy_staging/main_<sha> && tar -x -C /appct/data/speculoos/deploy_staging/main_<sha>'
 q release deploy --from /gaia_database/deploy_staging/main_<sha>/src --sha <sha>
 ```

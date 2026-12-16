@@ -576,20 +576,20 @@ def test_recipient_list_lives_in_the_queue_config(tmp_path, monkeypatch, capsys)
     monkeypatch.delenv('ORCHARD_QUEUE_CONFIG', raising=False)
     conf = root / 'config.json'
     conf.write_text('{"notify": {"transport": "outbox", "to": ["mh2143@cam.ac.uk"]}, "max_cores": 100}')
-    assert cli.main(['notify', 'recipients', '--add', 'cj467@cam.ac.uk']) == 0
+    assert cli.main(['notify', 'recipients', '--add', 'second@example.org']) == 0
     out = capsys.readouterr().out
-    assert 'mh2143@cam.ac.uk, cj467@cam.ac.uk' in out and 'nothing is sent until it is smtp' in out
+    assert 'mh2143@cam.ac.uk, second@example.org' in out and 'nothing is sent until it is smtp' in out
     data = json.loads(conf.read_text())
-    assert data['notify']['to'] == ['mh2143@cam.ac.uk', 'cj467@cam.ac.uk'] and data['max_cores'] == 100
+    assert data['notify']['to'] == ['mh2143@cam.ac.uk', 'second@example.org'] and data['max_cores'] == 100
     assert data['notify']['transport'] == 'outbox'
-    assert cli.main(['notify', 'recipients', '--add', 'CJ467@cam.ac.uk']) == 0          # already there
+    assert cli.main(['notify', 'recipients', '--add', 'SECOND@example.org']) == 0          # already there
     assert cli.main(['notify', 'recipients', '--remove', 'mh2143@cam.ac.uk']) == 0
     assert cli.main(['notify', 'recipients', '--add', 'not-an-address']) == 2
     assert cli.main(['notify', 'recipients', '--remove', 'nobody@example.org']) == 2
-    assert json.loads(conf.read_text())['notify']['to'] == ['cj467@cam.ac.uk']
+    assert json.loads(conf.read_text())['notify']['to'] == ['second@example.org']
     capsys.readouterr()
     assert cli.main(['notify', 'recipients']) == 0
-    assert 'recipients ({}): cj467@cam.ac.uk'.format(conf) in capsys.readouterr().out
+    assert 'recipients ({}): second@example.org'.format(conf) in capsys.readouterr().out
 
 
 def test_recipients_without_a_config_file(tmp_path, monkeypatch):

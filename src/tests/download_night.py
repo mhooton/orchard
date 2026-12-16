@@ -13,7 +13,7 @@ from astropy.io import fits
 import glob
 
 # Configuration
-REMOTE_HOST = "speculoos@appcs.ra.phy.cam.ac.uk"
+REMOTE_HOST = os.environ.get("ORCHARD_JUMP_HOST")     # user@host of the jump server: see SERVER_ACCESS.md (private)
 REMOTE_TOPDIR = "/appct/data/SPECULOOSPipeline"
 LOCAL_TOPDIR = "/Users/matthewhooton/data/SPECULOOSPipeline"
 
@@ -236,6 +236,9 @@ def main():
 
     # Download basic data (unless no-download flag is set)
     if not args.no_download:
+        if not REMOTE_HOST:
+            print("Error: set ORCHARD_JUMP_HOST to the jump server's user@host (see SERVER_ACCESS.md)")
+            sys.exit(1)
         fits_dir = download_basic_data(args.telescope_name, args.date)
     else:
         # Construct the fits directory path without downloading
