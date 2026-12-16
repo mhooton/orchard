@@ -10,5 +10,7 @@ src/tests/*
 # Built documentation
 docs/_build/
 
-# How to log in to the servers: private, never committed
+# Private, never committed: how to log in to the servers, and lists of targets by telescope and night
 SERVER_ACCESS.md
+private/
+docs/telescope_faults_census.csv
