@@ -8,6 +8,8 @@
 **The photometry pipeline of the [SPECULOOS](https://www.speculoos.uliege.be/) telescopes.** Orchard turns each night's
 raw images into light curves of small, cool, nearby stars, which are searched for transiting planets.
 
+**Documentation: [orchard.readthedocs.io](https://orchard.readthedocs.io)**
+
 <p align="center">
   <img src="docs/_static/stages.svg" width="860"
        alt="The four groups of stages. Calibrate, T1 to T6. Locate, T7 and T8. Measure, T9 and T10. Publish, T11 and T12.">
@@ -27,6 +29,8 @@ optical cameras and the near-infrared camera SPIRIT, and it also supports SAINT-
 
 ## Documentation
 
+These pages are also on the [documentation site](https://orchard.readthedocs.io), which you can search, except the server notes.
+
 | I want to… | Read |
 |---|---|
 | use a SPECULOOS light curve | [Data products](docs/data-products.md): which file to open, what each column means, which version made it |
@@ -35,7 +39,7 @@ optical cameras and the near-infrared camera SPIRIT, and it also supports SAINT-
 | find out why a night looks odd | [Quality monitoring](docs/quality.md) and [troubleshooting](docs/troubleshooting.md) |
 | run it, or add a telescope | [Running the pipeline](docs/running.md) and [telescopes and cameras](docs/instruments.md) |
 | change the code | [Development](docs/development.md) |
-| look after the servers | [The job queue](docs/job-queue.md), starting with its [day-to-day operations](docs/job-queue.md#day-to-day-operations). The login details are kept privately |
+| look after the servers (server notes) | [The job queue](docs/job-queue.md), starting with its [day-to-day operations](docs/job-queue.md#day-to-day-operations). The login details are kept privately |
 
 There are also design notes on [plate solving](docs/plate-solving.md), the
 [calibration register](docs/calibration-register.md), [shutter detection](docs/shutter-detection.md),
