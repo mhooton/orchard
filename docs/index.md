@@ -11,6 +11,12 @@ raw images into light curves of small, cool, nearby stars, which are searched fo
 
 ![The four groups of stages. Calibrate, T1 to T6. Locate, T7 and T8. Measure, T9 and T10. Publish, T11 and T12.](_static/stages.svg)
 
+![Brightness of the star SPECULOOS-3 over nine hours. It dips by about half a per cent for 27 minutes, inside the shaded band that marks the expected transit.](_static/example_lightcurve.png)
+
+The light curve of SPECULOOS-3 from Artemis on 2 August 2023, as orchard 5.1.1 made it. The small planet SPECULOOS-3 b
+crosses the star once. The shaded band marks when the paper that announced the planet says it should
+([Gillon et al. 2024](https://arxiv.org/abs/2406.00794)).
+
 ## Where to start
 
 ::::{grid} 1 1 2 2
