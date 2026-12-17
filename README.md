@@ -8,6 +8,8 @@
 **The photometry pipeline of the [SPECULOOS](https://www.speculoos.uliege.be/) telescopes.** Orchard turns each night's
 raw images into light curves of small, cool, nearby stars, which are searched for transiting planets.
 
+**Documentation: [orchard.readthedocs.io](https://orchard.readthedocs.io)**
+
 <p align="center">
   <img src="docs/_static/stages.svg" width="860"
        alt="The four groups of stages. Calibrate, T1 to T6. Locate, T7 and T8. Measure, T9 and T10. Publish, T11 and T12.">
@@ -26,6 +28,9 @@ Orchard processes every night from Io, Europa, Ganymede and Callisto at Paranal 
 optical cameras and the near-infrared camera SPIRIT, and it also supports SAINT-EX in Mexico.
 
 ## Documentation
+
+All of these pages except the job queue are also on the [documentation site](https://orchard.readthedocs.io), which you
+can search.
 
 | I want to… | Read |
 |---|---|
