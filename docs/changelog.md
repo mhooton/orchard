@@ -22,6 +22,7 @@ find the version that made a file.
 
 | Version | Date | What changed |
 |---|---|---|
+| 5.3.1 | 17 Dec 2026 | Documentation only: a searchable site, a shorter README and the MIT licence |
 | 5.1.3 | 10 Nov 2026 | Clearer labels in the operations digest |
 | 5.1.2 | 6 Nov 2026 | A configuration without calibrations no longer stops T1; unreadable photometry files are left out |
 | 5.1.1 | 29 Oct 2026 | Crash fixes |
